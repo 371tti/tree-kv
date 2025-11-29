@@ -1,4 +1,4 @@
-use tree_db::allocator::{ShardedAlloc, total_used_bytes};
+use tree_kv::allocator::{ShardedAlloc, total_used_bytes};
 
 #[global_allocator]
 static A: ShardedAlloc = ShardedAlloc;
